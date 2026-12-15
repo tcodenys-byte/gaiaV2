@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaia2fw"
+version = "0.1.0"
+description = "Roland GAIA-2 firmware unpacker and core-1 synth engine loader (ELF for Ghidra/IDA/etc.)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "pyelftools", "unicorn>=2"]
+
+[project.scripts]
+gaia2fw = "gaia2fw.__main__:main"
+
+[tool.setuptools]
+packages = ["gaia2fw"]

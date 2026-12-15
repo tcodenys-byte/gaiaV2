@@ -1,0 +1,13 @@
+# Roland firmware is copyrighted - never commit it or anything extracted from it
+*_up.bin
+*.bin
+*.elf
+out/
+*_map.json
+
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
